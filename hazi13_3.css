@@ -1,0 +1,48 @@
+body {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fa;
+    color: #243447;
+}
+
+h1 {
+    color: #245b82;
+}
+
+select,
+button {
+    padding: 10px;
+    margin: 8px 4px 16px 0;
+    border: 1px solid #9aafbf;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+select {
+    max-width: 100%;
+}
+
+button {
+    background-color: #2874a6;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b4f72;
+}
+
+#kommentLista {
+    padding-left: 24px;
+}
+
+#kommentLista li {
+    margin: 12px 0;
+    padding: 14px;
+    border-radius: 8px;
+    background-color: white;
+    line-height: 1.5;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
